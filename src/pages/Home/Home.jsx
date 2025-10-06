@@ -22,7 +22,8 @@ export default function Home() {
 
       <main
         id="main-content"
-        className="min-h-screen bg-gray-50 py-8 px-4 sm:px-6 lg:px-8"
+        // CHANGE APPLIED HERE: Adjust pt-24 as needed to match your header's height.
+        className="min-h-screen bg-gray-50 pt-30 pb-8 px-4 sm:px-6 lg:px-8"
       >
         <header className="max-w-4xl mx-auto mb-8">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
